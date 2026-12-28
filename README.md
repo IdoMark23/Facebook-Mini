@@ -1,6 +1,6 @@
 # Facebook Mini
 
-Facebook Mini is a collaborative C#/.NET course project focused on writing code that is easy to read, change, and maintain. The application uses Facebook profiles, feeds, and galleries as a setting for solving common engineering problems, including dependencies on an external API, repeated UI construction, and synchronization between commands and UI state.
+Facebook Mini is a collaborative C#/.NET course project focused on readability, maintainability, and scalability. The application uses Facebook profiles, feeds, and galleries as a setting for solving common engineering problems, including dependencies on an external API, repeated UI construction, and synchronization between commands and UI state.
 
 ## Design patterns
 
@@ -14,11 +14,3 @@ Each pattern addresses a specific problem in the code. The original class and se
 | 3 | Command | Separate click handling from what each menu action does. `SmartButton` invokes an `ICommand`. | [Class](umlDiagrams/Command/class-diagram.png) · [Sequence](umlDiagrams/Command/sequence-diagram.png) |
 | 3 | Observer | Keep buttons in sync with command state. `CommandObserverForButton` listens for changes and updates the button. | [Class](umlDiagrams/Observer/class-diagram.png) · [Sequence](umlDiagrams/Observer/sequence-diagram.png) |
 | 3 | Strategy | Reuse the same command class for different actions. `CommandWithDelegate` gets its behavior from an injected `Action`. | [Class](umlDiagrams/Strategy/class-diagram.png) · [Sequence](umlDiagrams/Strategy/sequence-diagram.png) |
-
-## Build on Windows
-
-1. Install Visual Studio with the **.NET desktop development** workload and the **.NET Framework 4.7.2 targeting pack**.
-2. Open `FacebookMini.sln`, restore NuGet packages, and select the **x64** configuration.
-3. Build the solution and set `FacebookMini` as the startup project.
-
-Live sign-in requires a Facebook app ID and the appropriate Graph API permissions. For the optional quick-connect button, set `FACEBOOK_MINI_ACCESS_TOKEN` locally before launching the app.
